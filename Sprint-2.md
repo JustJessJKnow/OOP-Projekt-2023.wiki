@@ -14,8 +14,7 @@ Verb/noun analyse:
 
 CRC-kort:
 
-<img width="322" alt="image" src="https://github.com/JustJessJKnow/OOP-Projekt-2023/assets/144020215/36ec9fcc-ec59-492d-af7e-eee363fb34bc">
-
+<img width="311" alt="image" src="https://github.com/JustJessJKnow/OOP-Projekt-2023/assets/144020215/74ede59e-6a5f-4fb0-b836-dda924ef4af4">
 
 Klassediagrammer (UML):
 Obs. på pilehoveder i UML:
