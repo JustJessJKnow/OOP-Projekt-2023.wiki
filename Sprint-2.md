@@ -1,1 +1,1 @@
-This is the second Sprints page.
+This is the second page of Sprint.
