@@ -17,7 +17,7 @@ CRC-kort:
 <img width="311" alt="image" src="https://github.com/JustJessJKnow/OOP-Projekt-2023/assets/144020215/74ede59e-6a5f-4fb0-b836-dda924ef4af4">
 
 Klassediagrammer (UML):
-Obs. på pilehoveder i UML:
 
-![image](https://github.com/JustJessJKnow/OOP-Projekt-2023/assets/144020215/54ae57a1-2525-4aa2-a324-a2c7a3d34a21)
+![image](https://github.com/JustJessJKnow/OOP-Projekt-2023/assets/144019236/40676e54-b29b-402e-9f79-fb0a01d84e85)
+
 
