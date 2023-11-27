@@ -1,1 +1,1 @@
-This is the third part of Sprint.
+This is the third page of Sprint.
